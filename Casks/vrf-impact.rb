@@ -1,6 +1,6 @@
 cask "vrf-impact" do
   version "0.2.0"
-  sha256 "6b2982a28f95bd1a6eda25574c5f4994c7b36b2e53bb30085c994563fefd7bfc"
+  sha256 "077f3ed4a0485fafae3892f3956bafafb532a9e596eeb47d237485e676109f83"
 
   url "https://github.com/nasaniss/vrf-impact-vote/releases/download/v#{version}/VRF-Impact_#{version}_universal.zip"
   name "VRF Impact"
